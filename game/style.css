@@ -1,0 +1,32 @@
+/* Ember Reach — page chrome only. The game itself is drawn on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #01030a;
+  color: #d7e8ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  width: 1280px;
+  max-width: 100vw;
+  margin: 0 auto;
+  padding: 12px 0 0;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  background: #030614;
+  border: 1px solid #1c2a44;
+  border-radius: 6px;
+}
+
+#hint {
+  margin: 8px 4px 0;
+  font-size: 13px;
+  color: #9fc4e8;
+  text-align: center;
+}
